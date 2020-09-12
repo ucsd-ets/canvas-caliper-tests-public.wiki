@@ -1,0 +1,31 @@
+# List of canvas caliper events (as of 2020-09-11)
+
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/quiz_submitted.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_deleted.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/course_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_state_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_state_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_category_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_membership_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/submission_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/submission_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/syllabus_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/wiki_page_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/wiki_page_deleted.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/wiki_page_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/user_account_association_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/discussion_topic_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/discussion_entry_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/grade_change.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/asset_accessed.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/logged_in.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/logged_out.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_created.json
