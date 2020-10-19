@@ -1,15 +1,15 @@
-# List of canvas caliper events (as of 2020-09-11)
+# List of canvas caliper events (as of 2020-09-11) and their status for selenium-based automated generation y
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_created.json
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_updated.json
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_created.json
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_created.json (DONE)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_updated.json (DONE)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_created.json (DONE)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_updated.json (DONE)
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/quiz_submitted.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/quiz_submitted.json (DEV)
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_created.json
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_deleted.json
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_created.json (SELENIUM FILE DIALOG PROBLEM)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_deleted.json (SELENIUM FILE DIALOG PROBLEM)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_updated.json (SELENIUM FILE DIALOG PROBLEM)
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/course_created.json
 
