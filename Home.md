@@ -1,4 +1,4 @@
-# List of canvas caliper events (as of 2020-09-11) and their status for selenium-based automated generation y
+# List of canvas caliper events (as of 2020-09-11) and their status for selenium-based automated generation
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_created.json (DONE)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_updated.json (DONE)
