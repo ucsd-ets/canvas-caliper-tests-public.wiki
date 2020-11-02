@@ -2,8 +2,8 @@
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_created.json (DONE)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_updated.json (DONE)
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_created.json (DONE)
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_updated.json (DONE)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_created.json (Breaking)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_updated.json (Breaking)
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/quiz_submitted.json (DEV)
 
@@ -11,7 +11,7 @@
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_deleted.json (SELENIUM FILE DIALOG PROBLEM)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_updated.json (SELENIUM FILE DIALOG PROBLEM)
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/course_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/course_created.json (DEV)
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_created.json
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_updated.json
