@@ -15,7 +15,7 @@
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_created.json (Note: turned off for instructors; confirm these are created via middleware)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_updated.json
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_state_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_state_created.json (what is difference vs enrollment_created?)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_state_updated.json
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_category_created.json
