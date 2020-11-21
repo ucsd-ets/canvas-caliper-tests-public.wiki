@@ -1,15 +1,15 @@
 # List of canvas caliper events (as of 2020-09-11) and their status for selenium or Canvas REST API-based automated generation
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_created.json (DONE)
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_updated.json (DONE)
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_created.json (Breaking)
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_updated.json (Breaking)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_created.json (selenium: MASTER)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_updated.json (selenium: MASTER)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_created.json (selenium Breaking)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/assignment_override_updated.json (selenium Breaking)
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/quiz_submitted.json (DEV)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/quiz_submitted.json (selenium: DEV)
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_created.json (SELENIUM FILE DIALOG PROBLEM)
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_deleted.json (SELENIUM FILE DIALOG PROBLEM)
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_updated.json (SELENIUM FILE DIALOG PROBLEM)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_created.json (selenium: file dialog problem; api: can't request ucf Uploader token)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_deleted.json (selenium: file dialog problem; )
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/attachment_updated.json (selenium: file dialog problem; api: )
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/course_created.json (DEV)
 
