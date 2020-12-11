@@ -19,7 +19,7 @@
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/enrollment_state_updated.json
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_category_created.json (DEV; via API)
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_created.json (
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_created.json (DEV; via API)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_membership_created.json
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/submission_created.json
