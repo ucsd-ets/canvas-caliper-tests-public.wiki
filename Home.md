@@ -22,10 +22,10 @@
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_created.json (DEV; via API)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/group_membership_created.json
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/submission_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/submission_created.json (need to submit to course API user is enrolled in - not instructor of)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/submission_updated.json
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/syllabus_updated.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/syllabus_updated.json (not in UCF API wrapper)
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/wiki_page_created.json
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/wiki_page_deleted.json
