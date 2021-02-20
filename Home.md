@@ -31,14 +31,14 @@
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/wiki_page_deleted.json (MASTER; via API)
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/wiki_page_updated.json (MASTER; via API)
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/user_account_association_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/user_account_association_created.json (MASTER; via API)
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/discussion_topic_created.json
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/discussion_entry_created.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/discussion_topic_created.json (MASTER; via API)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/discussion_entry_created.json (MASTER; via API)
 
 * https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/grade_change.json
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/asset_accessed.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/asset_accessed.json (MASTER; via API)
 
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/logged_in.json
-* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/logged_out.json
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/logged_in.json (MASTER; via selenium)
+* https://d1raj86qipxohr.cloudfront.net/production/caliper/event-types/logged_out.json (MASTER; via selnium)
